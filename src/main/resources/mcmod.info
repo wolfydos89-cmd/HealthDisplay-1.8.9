@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "healthdisplay",
+    "name": "Health Display",
+    "description": "Minimal HUD showing player health with the hardcore heart icon, movable and resizable anywhere on screen.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["Blooddate"]
+  }
+]
